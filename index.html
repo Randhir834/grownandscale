@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Grow & Scale | Premium Digital Marketing Agency in Bangalore, India</title>
+  <meta name="description" content="Grow & Scale is a world-class premium digital marketing and branding agency in Bangalore. We specialize in high-end Website Design, Packaging Design, Lead Generation, and Social Media Marketing.">
+  <meta name="keywords" content="Digital Marketing Agency in Bangalore, Website Design Company, Packaging Design Agency, Lead Generation Services, Social Media Marketing Agency, Branding Agency India, Professional Web Development, Digital Growth Solutions">
+  <meta name="author" content="Grow & Scale">
+  <meta name="robots" content="index, follow">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Premium Cursor -->
+  <div class="custom-cursor" id="customCursor"></div>
+  <div class="custom-cursor-follower" id="customCursorFollower"></div>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-glow-circle"></div>
+    <div class="loader-text">GROW & SCALE</div>
+  </div>
+
+  <!-- Interactive 3D Canvas Background -->
+  <div class="bg-canvas-container">
+    <canvas id="bgCanvas"></canvas>
+  </div>
+
+  <!-- Ambient Glowing Blobs -->
+  <div class="glowing-blobs-container">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <div class="logo-icon"></div>
+        Grow & Scale
+      </a>
+      
+      <nav id="navMenu">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact" class="nav-cta">Book Consultation</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle Navigation Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="hero-tagline">Grow & Scale</div>
+        <h1 class="hero-title">
+          Grow Faster.
+          <span>Scale Smarter.</span>
+        </h1>
+        <p class="hero-description">
+          Helping Indian Businesses Grow Faster with Powerful Digital Solutions. We help ambitious businesses increase their online presence, generate high-quality leads, build memorable brands, and create websites that convert visitors into customers.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">
+            Book Free Consultation <i class="fas fa-calendar-alt"></i>
+          </a>
+          <a href="#portfolio" class="btn btn-secondary">
+            View Our Work <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-glow-back"></div>
+        
+
+        <div class="cards-container-3d focus-website">
+          <!-- Card 1: Website Design Mockup -->
+          <div class="hero-card card-website" data-service="website">
+            <div class="browser-header">
+              <div class="window-dots">
+                <div class="window-dot red"></div>
+                <div class="window-dot yellow"></div>
+                <div class="window-dot green"></div>
+              </div>
+              <div class="browser-address">growscale.in/medical</div>
+            </div>
+            <div class="mockup-img-wrapper">
+              <img src="assets/medical_website.png" alt="Medical Clinic Website Case Study" class="mockup-img-hero">
+            </div>
+            <div class="mockup-overlay-tag">Website Design</div>
+          </div>
+
+          <!-- Card 2: Packaging Design Mockup -->
+          <div class="hero-card card-packaging" data-service="packaging">
+            <div class="mockup-img-wrapper">
+              <img src="assets/elixir_packaging.jpg" alt="Elixir Extra Virgin Olive Oil Premium Packaging" class="mockup-img-hero">
+            </div>
+            <div class="mockup-overlay-tag">Packaging Design</div>
+          </div>
+
+          <!-- Card 3: Lead Generation Mockup -->
+          <div class="hero-card card-leads" data-service="leads">
+            <div class="card-tag">LEAD GENERATION</div>
+            <h4 class="leads-title">Performance Campaigns</h4>
+            
+            <div class="leads-stats">
+              <div class="l-stat">
+                <span class="l-num color-green">+342%</span>
+                <span class="l-lbl">ROI Boost</span>
+              </div>
+              <div class="l-stat">
+                <span class="l-num">24.5K</span>
+                <span class="l-lbl">Leads Generated</span>
+              </div>
+            </div>
+
+            <div class="leads-chart-wrapper">
+              <svg viewBox="0 0 180 50" width="100%" height="100%">
+                <defs>
+                  <linearGradient id="neonLeadsGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.4"></stop>
+                    <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"></stop>
+                  </linearGradient>
+                </defs>
+                <path d="M 0 45 Q 30 15 60 35 T 120 10 T 180 5 L 180 50 L 0 50 Z" fill="url(#neonLeadsGrad)"></path>
+                <path d="M 0 45 Q 30 15 60 35 T 120 10 T 180 5" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round"></path>
+                <circle cx="120" cy="10" r="3" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"></circle>
+              </svg>
+            </div>
+            <div class="mockup-overlay-tag">Lead Gen</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">What We Do</span>
+        <h2 class="section-title">Services Built for Real Growth</h2>
+        <p class="section-desc">We combine data-driven insights with world-class engineering and aesthetics to help your brand thrive online.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service Card 1 -->
+        <div class="service-card reveal">
+          <div class="service-icon-wrapper">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <h3>Website Design & Development</h3>
+          <p>Modern, responsive, SEO-friendly websites engineered to captivate audiences, optimize performance, and convert everyday visitors into loyal customers.</p>
+          <a href="#contact" class="service-link">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="service-card reveal">
+          <div class="service-icon-wrapper">
+            <i class="fas fa-box-open"></i>
+          </div>
+          <h3>Packaging Design</h3>
+          <p>Premium product packaging designs that command attention on competitive shelves, deliver unique tactile vibes, and build unforgettable brand recognition.</p>
+          <a href="#contact" class="service-link">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="service-card reveal">
+          <div class="service-icon-wrapper">
+            <i class="fas fa-bullseye"></i>
+          </div>
+          <h3>Lead Generation</h3>
+          <p>Generate highly qualified, ready-to-buy leads through strategically structured marketing funnels and high-performing advertising campaigns that fuel business growth.</p>
+          <a href="#contact" class="service-link">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="service-card reveal">
+          <div class="service-icon-wrapper">
+            <i class="fas fa-share-nodes"></i>
+          </div>
+          <h3>Social Media Marketing</h3>
+          <p>Establish a compelling online presence and trigger customer engagement with performance-driven ad strategies, sleek branding, and creative content.</p>
+          <a href="#contact" class="service-link">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="section" id="why-choose-us" style="background: rgba(17, 24, 39, 0.2);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Why Choose Us</span>
+        <h2 class="section-title">Engineered for Your Success</h2>
+        <p class="section-desc">We deliver enterprise-level excellence by pairing cutting-edge strategies with seamless project delivery.</p>
+      </div>
+
+      <div class="why-grid">
+        <!-- Card 1 -->
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fas fa-lightbulb"></i></div>
+          <h4>Creative Thinking</h4>
+          <p>Fresh, innovative perspectives tailored specifically to your market positioning.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fas fa-chart-line"></i></div>
+          <h4>ROI-Focused</h4>
+          <p>We optimize every campaign and element to drive maximum return on investment.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fas fa-compass"></i></div>
+          <h4>Modern Design</h4>
+          <p>Luxurious and clean layouts aligned with global visual design trends.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fas fa-bolt"></i></div>
+          <h4>Fast Delivery</h4>
+          <p>Agile sprints ensure we ship products on time without sacrificing quality.</p>
+        </div>
+        <!-- Card 5 -->
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fas fa-comments"></i></div>
+          <h4>Transparent</h4>
+          <p>Zero hidden clauses. Stay informed through weekly updates and dashboards.</p>
+        </div>
+        <!-- Card 6 -->
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fas fa-headset"></i></div>
+          <h4>Dedicated Support</h4>
+          <p>We are always available to help solve critical technical bottlenecks.</p>
+        </div>
+        <!-- Card 7 -->
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fas fa-database"></i></div>
+          <h4>Data-Driven</h4>
+          <p>No assumptions. Decisions are backed by thorough data analytics.</p>
+        </div>
+        <!-- Card 8 -->
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fas fa-users"></i></div>
+          <h4>Experienced Team</h4>
+          <p>Highly qualified designers and engineers driving product lifecycles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Portfolio</span>
+        <h2 class="section-title">Our Featured Projects</h2>
+        <p class="section-desc">Explore a selection of high-end branding, packaging, and digital platforms we have created for scaling businesses.</p>
+      </div>
+
+      <div class="portfolio-filters reveal">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="packaging">Packaging</button>
+      </div>
+
+      <div class="portfolio-grid reveal">
+        <!-- Project 1: Elixir Olive Oil Packaging -->
+        <div class="portfolio-card" data-category="packaging">
+          <div class="portfolio-img-container">
+            <img class="portfolio-img" src="assets/elixir_packaging.jpg" alt="Elixir Extra Virgin Olive Oil Premium Packaging Mockup">
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Packaging Design</span>
+            <h3>Elixir Olive Oil</h3>
+            <p>Luxury glass bottle and box packaging with gold foil branding.</p>
+          </div>
+        </div>
+
+        <!-- Project 2: Jumbo Makhana Packaging -->
+        <div class="portfolio-card" data-category="packaging">
+          <div class="portfolio-img-container">
+            <img class="portfolio-img" src="assets/makhana_packaging.jpg" alt="Makhe Jumbo Makhana Packaging Mockup">
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">FMCG Branding</span>
+            <h3>Jumbo Makhana Packaging</h3>
+            <p>Premium pouch packaging and identity for gourmet roasted fox nuts.</p>
+          </div>
+        </div>
+
+        <!-- Project 3: Website Design -->
+        <div class="portfolio-card" data-category="web">
+          <div class="portfolio-img-container">
+            <img class="portfolio-img" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="GrowthScale Web Dashboard Mockup">
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Website Design</span>
+            <h3>GrowthScale Portal</h3>
+            <p>A fast, modern corporate web presence with dark glassmorphism layout.</p>
+          </div>
+        </div>
+
+        <!-- Project 4: Restaurant Branding -->
+        <div class="portfolio-card" data-category="branding">
+          <div class="portfolio-img-container">
+            <img class="portfolio-img" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80" alt="Spicy Bistro Restaurant Menu and Table Mockup">
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Restaurant Branding</span>
+            <h3>Spicy Bistro Identity</h3>
+            <p>High-end menus, logos, and custom graphics for elite dining.</p>
+          </div>
+        </div>
+
+        <!-- Project 5: Real Estate Website -->
+        <div class="portfolio-card" data-category="web">
+          <div class="portfolio-img-container">
+            <img class="portfolio-img" src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=600&q=80" alt="Bengaluru Estates Luxury Villa Finder Mockup">
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Website Design</span>
+            <h3>Real Estate Website</h3>
+            <p>Modern luxury property finder dashboard with instant search.</p>
+          </div>
+        </div>
+
+        <!-- Project 6: Medical Website -->
+        <div class="portfolio-card" data-category="web">
+          <div class="portfolio-img-container">
+            <img class="portfolio-img" src="assets/medical_website.png" alt="Grow & Scale Medical Website Case Study">
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Website Design</span>
+            <h3>Medical Website</h3>
+            <p>Responsive booking portal built for Bengaluru clinic systems.</p>
+          </div>
+        </div>
+
+        <!-- Project 7: Startup Branding -->
+        <div class="portfolio-card" data-category="branding">
+          <div class="portfolio-img-container">
+            <img class="portfolio-img" src="https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?auto=format&fit=crop&w=600&q=80" alt="Fintech App Brand Refresh Mockup">
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Startup Branding</span>
+            <h3>Fintech Brand Refresh</h3>
+            <p>Vibrant, neon branding assets for a scaling mobile banking app.</p>
+          </div>
+        </div>
+
+        <!-- Project 8: Ayurvedic Face Cream Packaging -->
+        <div class="portfolio-card" data-category="packaging">
+          <div class="portfolio-img-container">
+            <img class="portfolio-img" src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=600&q=80" alt="Ayurvedic Face Cream Glass Jar Packaging Mockup">
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Packaging Design</span>
+            <h3>Face Cream Jar</h3>
+            <p>Luxury glass jar and metallic label branding for herbal skin care.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Process Section -->
+  <section class="section" id="process" style="background: rgba(17, 24, 39, 0.25);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">How We Work</span>
+        <h2 class="section-title">The Path to Scale</h2>
+        <p class="section-desc">Our highly refined collaborative development lifecycle guarantees transparency, quality, and fast turnaround.</p>
+      </div>
+
+      <div class="process-timeline">
+        <!-- Step 1 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-step">Step 01</span>
+            <h4>Discovery Call</h4>
+            <p>We start with a thorough discussion to understand your unique business goals, target audience, technical bottlenecks, and market competitors.</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-step">Step 02</span>
+            <h4>Strategy Planning</h4>
+            <p>Our team drafts a data-driven, ROI-focused strategy roadmap detailing user experience maps, campaign budgets, and tech architecture.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-step">Step 03</span>
+            <h4>Design & Development</h4>
+            <p>We craft high-fidelity visual mockups, packaging layout plans, and convert approved structures into responsive, lighting-fast code.</p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-step">Step 04</span>
+            <h4>Review & Feedback</h4>
+            <p>We run interactive testing reviews where we gather your team's feedback to fine-tune the aesthetics, performance, and copies.</p>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-step">Step 05</span>
+            <h4>Final Delivery</h4>
+            <p>Your platform is launched. Packaging design vectors are shipped. Ad tracking scripts go live. Everything is completely verified for launch.</p>
+          </div>
+        </div>
+
+        <!-- Step 6 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-step">Step 06</span>
+            <h4>Growth & Support</h4>
+            <p>We execute active lead-gen ads, optimization routines, analyze data inputs, and provide continuous support to help you scale effectively.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-content reveal">
+        <span class="section-subtitle" style="margin-left: 0; text-align: left;">Who We Are</span>
+        <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Transforming Brands Globally from Bengaluru</h2>
+        <p class="about-text">
+          Grow & Scale is a premium digital marketing agency dedicated to helping businesses grow through innovative design, strategic marketing, and high-performing digital solutions.
+        </p>
+        <p class="about-text">
+          Our mission is to empower startups, entrepreneurs, and established businesses with creative branding, modern websites, lead generation systems, and result-driven marketing strategies that create long-term success.
+        </p>
+        
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-num">120+</span>
+            <span class="stat-label">Clients Scaled</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">5x</span>
+            <span class="stat-label">Average ROI</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">99%</span>
+            <span class="stat-label">Success Rate</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-visual reveal">
+        <!-- Floating abstract 3D nodes designed using CSS/SVG -->
+        <svg viewBox="0 0 300 300" width="100%" height="300" style="max-width: 400px;">
+          <defs>
+            <radialGradient id="nodeGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.3"></stop>
+              <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"></stop>
+            </radialGradient>
+          </defs>
+          <circle cx="150" cy="150" r="120" fill="url(#nodeGrad)"></circle>
+          
+          <!-- Connecting futuristic grid lines -->
+          <line x1="50" y1="100" x2="150" y2="50" stroke="rgba(34, 211, 238, 0.3)" stroke-width="1.5"></line>
+          <line x1="150" y1="50" x2="250" y2="100" stroke="rgba(34, 211, 238, 0.3)" stroke-width="1.5"></line>
+          <line x1="250" y1="100" x2="220" y2="220" stroke="rgba(34, 211, 238, 0.3)" stroke-width="1.5"></line>
+          <line x1="220" y1="220" x2="80" y2="220" stroke="rgba(34, 211, 238, 0.3)" stroke-width="1.5"></line>
+          <line x1="80" y1="220" x2="50" y2="100" stroke="rgba(34, 211, 238, 0.3)" stroke-width="1.5"></line>
+          
+          <line x1="50" y1="100" x2="150" y2="150" stroke="rgba(139, 92, 246, 0.4)" stroke-width="1"></line>
+          <line x1="150" y1="50" x2="150" y2="150" stroke="rgba(139, 92, 246, 0.4)" stroke-width="1"></line>
+          <line x1="250" y1="100" x2="150" y2="150" stroke="rgba(139, 92, 246, 0.4)" stroke-width="1"></line>
+          <line x1="220" y1="220" x2="150" y2="150" stroke="rgba(139, 92, 246, 0.4)" stroke-width="1"></line>
+          <line x1="80" y1="220" x2="150" y2="150" stroke="rgba(139, 92, 246, 0.4)" stroke-width="1"></line>
+
+          <!-- Glowing Nodes representing Indian Business Growth hubs -->
+          <circle cx="150" cy="150" r="10" fill="#22d3ee" filter="drop-shadow(0 0 8px #22d3ee)"></circle>
+          <circle cx="50" cy="100" r="7" fill="#8b5cf6" filter="drop-shadow(0 0 5px #8b5cf6)"></circle>
+          <circle cx="150" cy="50" r="7" fill="#3b82f6" filter="drop-shadow(0 0 5px #3b82f6)"></circle>
+          <circle cx="250" cy="100" r="7" fill="#8b5cf6" filter="drop-shadow(0 0 5px #8b5cf6)"></circle>
+          <circle cx="220" cy="220" r="7" fill="#3b82f6" filter="drop-shadow(0 0 5px #3b82f6)"></circle>
+          <circle cx="80" cy="220" r="7" fill="#22d3ee" filter="drop-shadow(0 0 5px #22d3ee)"></circle>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="section" id="team" style="background: rgba(17, 24, 39, 0.2);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">The Experts</span>
+        <h2 class="section-title">Meet Our Leadership Team</h2>
+        <p class="section-desc">Our team comprises highly creative Indian industry professionals committed to accelerating your product growth.</p>
+      </div>
+
+      <div class="team-grid">
+        <!-- Team 1: Priya Nair -->
+        <div class="team-card reveal">
+          <div class="team-avatar-container">
+            <img class="team-img" src="assets/team_priya.jpg" alt="Priya Nair - Creative Director">
+          </div>
+          <div class="team-info">
+            <div class="team-name">Priya Nair</div>
+            <div class="team-role">Creative Director</div>
+            <div class="team-socials">
+              <a href="#" aria-label="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Dribbble Profile"><i class="fab fa-dribbble"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Team 2: Amit Verma -->
+        <div class="team-card reveal">
+          <div class="team-avatar-container">
+            <img class="team-img" src="assets/team_amit.jpg" alt="Amit Verma - Lead Web Designer">
+          </div>
+          <div class="team-info">
+            <div class="team-name">Amit Verma</div>
+            <div class="team-role">Lead Web Designer</div>
+            <div class="team-socials">
+              <a href="#" aria-label="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Team 3: Ananya Sen -->
+        <div class="team-card reveal">
+          <div class="team-avatar-container">
+            <img class="team-img" src="assets/team_ananya.jpg" alt="Ananya Sen - Graphic Designer">
+          </div>
+          <div class="team-info">
+            <div class="team-name">Ananya Sen</div>
+            <div class="team-role">Graphic Designer</div>
+            <div class="team-socials">
+              <a href="#" aria-label="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Behance Profile"><i class="fab fa-behance"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Team 4: Kabir Malhotra -->
+        <div class="team-card reveal">
+          <div class="team-avatar-container">
+            <img class="team-img" src="assets/team_kabir.jpg" alt="Kabir Malhotra - Digital Marketing Specialist">
+          </div>
+          <div class="team-info">
+            <div class="team-name">Kabir Malhotra</div>
+            <div class="team-role">Digital Marketing Specialist</div>
+            <div class="team-socials">
+              <a href="#" aria-label="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Twitter Profile"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Team 5: Neha Gupta -->
+        <div class="team-card reveal">
+          <div class="team-avatar-container">
+            <img class="team-img" src="assets/team_neha.jpg" alt="Neha Gupta - Social Media Manager">
+          </div>
+          <div class="team-info">
+            <div class="team-name">Neha Gupta</div>
+            <div class="team-role">Social Media Manager</div>
+            <div class="team-socials">
+              <a href="#" aria-label="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Instagram Profile"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Testimonials</span>
+        <h2 class="section-title">Client Success Stories</h2>
+        <p class="section-desc">See how we have helped business owners scale their operations and capture key market share.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card reveal">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p class="testimonial-text">"Our business saw a significant increase in leads after working with Grow & Scale. Their team truly understands digital growth."</p>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <div class="client-info">
+            <div class="client-avatar-placeholder">VM</div>
+            <div>
+              <div class="client-name">Vikram Mehta</div>
+              <div class="client-company">Founder, TechVantage India</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card reveal">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p class="testimonial-text">"The packaging design exceeded our expectations and gave our brand a premium identity."</p>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <div class="client-info">
+            <div class="client-avatar-placeholder">DP</div>
+            <div>
+              <div class="client-name">Deepa Patel</div>
+              <div class="client-company">Marketing Lead, Organic India Foods</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card reveal">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p class="testimonial-text">"Our website looks amazing and has noticeably improved our customer inquiries."</p>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <div class="client-info">
+            <div class="client-avatar-placeholder">AR</div>
+            <div>
+              <div class="client-name">Arjun Rao</div>
+              <div class="client-company">Director, Bengaluru Estates</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info-container reveal">
+        <div>
+          <span class="section-subtitle" style="margin-left: 0; text-align: left;">Contact Us</span>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Let's Create Something Premium Together</h2>
+          
+          <div class="contact-details">
+            <!-- Details 1 -->
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+              <div class="contact-text">
+                <h5>Call Us</h5>
+                <p>+91 7479967540</p>
+              </div>
+            </div>
+            <!-- Details 2 -->
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-text">
+                <h5>Our Office</h5>
+                <p>Oxford Towers, Kodihalli, Bengaluru, Karnataka, India</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-cta-buttons">
+            <a href="https://wa.me/917479967540" target="_blank" class="btn btn-whatsapp">
+              <i class="fab fa-whatsapp"></i> WhatsApp Us
+            </a>
+            <a href="tel:+917479967540" class="btn btn-call">
+              <i class="fas fa-phone-alt"></i> Call Directly
+            </a>
+          </div>
+        </div>
+
+        <!-- Simulated Google Map with Premium Cyber styling -->
+        <div class="map-placeholder">
+          <div class="map-grid-pattern"></div>
+          <div class="map-location-marker">
+            <div class="marker-pin"></div>
+            <div class="marker-label">Grow & Scale Headquarters</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-container reveal">
+        <h3 style="margin-bottom: 2.5rem; font-size: 1.8rem; background: linear-gradient(135deg, #fff, var(--accent-cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Send an Inquiry</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <input type="text" id="formName" placeholder=" " required>
+            <label for="formName">Full Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="formEmail" placeholder=" " required>
+            <label for="formEmail">Email Address</label>
+          </div>
+          <div class="form-group">
+            <textarea id="formMsg" placeholder=" " required></textarea>
+            <label for="formMsg">Tell Us About Your Project</label>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn">
+            Submit Project Details <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+        <div class="form-message success" id="formSuccess"></div>
+        <div class="form-message error" id="formError"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <div class="logo-icon"></div>
+          Grow & Scale
+        </a>
+        <p class="footer-desc">Helping ambitious brands grow and scale through high-end digital experiences, strategic marketing, and modern designs.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#process">Our Process</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">Web Development</a></li>
+          <li><a href="#services">Packaging Design</a></li>
+          <li><a href="#services">Lead Generation</a></li>
+          <li><a href="#services">Social Media Ads</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h5>Get in Touch</h5>
+        <ul style="gap: 1.2rem;">
+          <li style="color: var(--text-secondary);"><i class="fas fa-envelope" style="color: var(--accent-cyan); margin-right: 0.5rem;"></i> info@growandscale.in</li>
+          <li style="color: var(--text-secondary);"><i class="fas fa-phone-alt" style="color: var(--accent-cyan); margin-right: 0.5rem;"></i> +91 7479967540</li>
+          <li style="color: var(--text-secondary); line-height: 1.5;"><i class="fas fa-map-marker-alt" style="color: var(--accent-cyan); margin-right: 0.5rem;"></i> Oxford Towers, Kodihalli, Bengaluru, Karnataka, India</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-copy">© 2026 Grow & Scale. All Rights Reserved.</p>
+      <div class="footer-legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript Logic -->
+  <script src="main.js"></script>
+</body>
+</html>
